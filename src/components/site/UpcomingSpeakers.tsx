@@ -14,7 +14,7 @@ interface UpcomingSpeaker {
 
 /* ─── Data ─────────────────────────────────────────────── */
 
-const speakers: UpcomingSpeaker[] = [
+export const completedSpeakers: UpcomingSpeaker[] = [
   {
     img: "/new-speakers/Rose Sagun.png",
     name: "Rose Sagun",
@@ -115,6 +115,8 @@ const speakers: UpcomingSpeaker[] = [
     bio: "William Tjhi has nearly two decades of experience in applying machine learning to industry problems. He earned his PhD from NTU in 2008, focusing on unsupervised learning for text data. His career includes time at A*STAR, where he scaled up ML with distributed systems, and at GovTech, where he contributed to early data science efforts. As the lead NLP at Traveloka, he tackled the challenges of NLP in low-resource Bahasa Indonesia, inspiring him to initiate a program for building NLP resources for Southeast Asian languages at AI Singapore. William was a foundational engineer for AI Singapore\u2019s 100 Experiments and AI Apprenticeship Program. Currently, he drives the development of regional and more inclusive LLMs in AI Singapore\u2019s AI Products division. He also provides AI technical advisory to MDDI Translation Technology, and actively participates in regional and global AI discourses including with communities like Data Science Indonesia, Data Science SG, Cambodia\u2019s AI Forum and UNESCO Coalition of Language Diversity.",
   },
 ];
+
+const upcomingSpeakers: UpcomingSpeaker[] = [];
 
 /* ─── Card ─────────────────────────────────────────────── */
 
@@ -340,16 +342,25 @@ export function UpcomingSpeakers() {
           <div className="flex items-end justify-between flex-wrap gap-6 mb-16">
             <div>
               <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
-                / Upcoming Speakers · 2026
+                / {upcomingSpeakers.length > 0
+                  ? "Upcoming Speakers"
+                  : "What's next"}
               </span>
               <h2 className="mt-4 text-4xl md:text-6xl font-bold tracking-tight max-w-3xl leading-[1.05]">
-                New voices, <span className="text-gradient">soon</span>.
+                {upcomingSpeakers.length > 0 ? (
+                  <>
+                    New voices, <span className="text-gradient">soon</span>.
+                  </>
+                ) : (
+                  <>
+                    More voices, <span className="text-gradient">soon</span>.
+                  </>
+                )}
               </h2>
               <p className="mt-6 text-muted-foreground max-w-xl">
-                The 2026 cohort brings in a new class of speakers; founders
-                building AI tools in Southeast Asia, policymakers at the table
-                where decisions get made, and researchers asking the questions
-                that matter.
+                {upcomingSpeakers.length > 0
+                  ? "Meet the speakers joining our next AI for ASIA program."
+                  : "We’re shaping what comes next for AI for ASIA. Check back soon for news about our next speakers and programs."}
               </p>
             </div>
             <a
@@ -360,15 +371,17 @@ export function UpcomingSpeakers() {
             </a>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4">
-            {speakers.map((s) => (
-              <UpcomingSpeakerCard
-                key={s.name}
-                speaker={s}
-                onSelect={setSelectedSpeaker}
-              />
-            ))}
-          </div>
+          {upcomingSpeakers.length > 0 && (
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4">
+              {upcomingSpeakers.map((s) => (
+                <UpcomingSpeakerCard
+                  key={s.name}
+                  speaker={s}
+                  onSelect={setSelectedSpeaker}
+                />
+              ))}
+            </div>
+          )}
         </div>
       </section>
 

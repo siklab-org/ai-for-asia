@@ -3,13 +3,14 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Image from "next/image";
+import { completedSpeakers } from "./UpcomingSpeakers";
 
 interface Speaker {
   img: string;
   name: string;
-  role: string;
-  logo: string;
-  bio: string;
+  role?: string;
+  logo?: string;
+  bio?: string;
 }
 
 const speakers: Speaker[] = [
@@ -134,6 +135,14 @@ const speakers: Speaker[] = [
   },
 ];
 
+const allSpeakers = [
+  ...speakers,
+  ...completedSpeakers.filter(
+    (completedSpeaker) =>
+      !speakers.some((speaker) => speaker.name === completedSpeaker.name),
+  ),
+];
+
 /* ─── Speaker Card ─────────────────────────────────────── */
 
 function SpeakerCard({
@@ -195,23 +204,27 @@ function SpeakerCard({
           <div className="text-sm font-semibold leading-tight truncate text-white">
             {speaker.name}
           </div>
-          <div className="text-xs text-white/60 mt-1 truncate">
-            {speaker.role}
-          </div>
-          <div className="mt-3">
-            <div className="inline-flex items-center bg-black/60 rounded-lg px-3 py-2.5 border border-white/20 shadow-sm">
-              <div className="relative h-10 w-[130px]">
-                <Image
-                  src={speaker.logo}
-                  alt=""
-                  fill
-                  sizes="130px"
+          {speaker.role && (
+            <div className="text-xs text-white/60 mt-1 truncate">
+              {speaker.role}
+            </div>
+          )}
+          {speaker.logo && (
+            <div className="mt-3">
+              <div className="inline-flex items-center bg-black/60 rounded-lg px-3 py-2.5 border border-white/20 shadow-sm">
+                <div className="relative h-10 w-[130px]">
+                  <Image
+                    src={speaker.logo}
+                    alt=""
+                    fill
+                    sizes="130px"
                     className={`object-contain drop-shadow-[0_0.5px_1px_rgba(0,0,0,0.3)] ${speaker.logo === "/speaker-logos/siklab.png" ? "brightness-0 invert" : ""}`}
                   />
                 </div>
               </div>
             </div>
-          </div>
+          )}
+        </div>
       </motion.div>
   );
 }
@@ -301,30 +314,36 @@ function SpeakerModal({
                 <h3 className="text-xl md:text-2xl font-bold text-white">
                   {speaker.name}
                 </h3>
-                <p className="text-sm text-white/50 mt-1">{speaker.role}</p>
+                {speaker.role && (
+                  <p className="text-sm text-white/50 mt-1">{speaker.role}</p>
+                )}
               </div>
 
               {/* Logo */}
-              <div className="mt-4">
-                <div className="inline-flex items-center bg-black/60 rounded-lg px-3 py-2.5 border border-white/20 shadow-sm">
-                  <div className="relative h-9 w-[140px]">
-                    <Image
-                      src={speaker.logo}
-                      alt=""
-                      fill
-                      sizes="140px"
-                      className={`object-contain drop-shadow-[0_0.5px_1px_rgba(0,0,0,0.3)] ${speaker.logo === "/speaker-logos/siklab.png" ? "brightness-0 invert" : ""}`}
-                    />
+              {speaker.logo && (
+                <div className="mt-4">
+                  <div className="inline-flex items-center bg-black/60 rounded-lg px-3 py-2.5 border border-white/20 shadow-sm">
+                    <div className="relative h-9 w-[140px]">
+                      <Image
+                        src={speaker.logo}
+                        alt=""
+                        fill
+                        sizes="140px"
+                        className={`object-contain drop-shadow-[0_0.5px_1px_rgba(0,0,0,0.3)] ${speaker.logo === "/speaker-logos/siklab.png" ? "brightness-0 invert" : ""}`}
+                      />
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
 
               <hr className="my-5 border-white/10" />
 
               {/* Bio */}
-              <p className="text-sm text-white/70 leading-relaxed">
-                {speaker.bio}
-              </p>
+              {speaker.bio && (
+                <p className="text-sm text-white/70 leading-relaxed">
+                  {speaker.bio}
+                </p>
+              )}
             </div>
           </motion.div>
         </motion.div>
@@ -358,7 +377,7 @@ export function Speakers() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 md:gap-4">
-            {speakers.map((s, i) => (
+            {allSpeakers.map((s, i) => (
               <SpeakerCard
                 key={s.name}
                 speaker={s}

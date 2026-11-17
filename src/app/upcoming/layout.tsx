@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Upcoming Speakers",
-  description:
-    "The 2026 AI for ASIA speaker line-up — founders building AI tools in Southeast Asia, policymakers, and researchers.",
+  title: "What's Next",
+  description: "Updates on the next AI for ASIA speakers and programs.",
   alternates: {
     canonical: "/upcoming",
   },
