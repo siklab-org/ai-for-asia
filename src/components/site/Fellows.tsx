@@ -562,7 +562,7 @@ export function Fellows() {
   return (
     <>
     <section id="fellows" className="relative py-28 md:py-36 overflow-hidden">
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-[100rem] px-6">
         <div className="mb-14 md:mb-20">
           <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
             / Outstanding Fellows &middot; 2025
@@ -612,7 +612,7 @@ export function Fellows() {
 
       </div>
 
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-[100rem] px-6">
         <div className="flex justify-center items-center gap-2 mt-6 md:mt-8">
           {fellows.map((f, i) => (
             <button
@@ -631,7 +631,7 @@ export function Fellows() {
     </section>
 
     <section id="all-fellows" className="relative py-16 md:py-24">
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-[100rem] px-6">
         <div className="mb-10 md:mb-14">
           <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
             / Fellows &middot; 2025

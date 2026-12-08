@@ -338,7 +338,7 @@ export function UpcomingSpeakers() {
   return (
     <>
       <section id="upcoming" className="relative py-32 px-6 overflow-hidden">
-        <div className="relative mx-auto max-w-7xl">
+        <div className="relative mx-auto max-w-[100rem]">
           <div className="flex items-end justify-between flex-wrap gap-6 mb-16">
             <div>
               <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">

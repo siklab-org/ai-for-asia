@@ -9,7 +9,7 @@ const items = [
 export function Future() {
   return (
     <section className="relative py-32 px-6">
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-[100rem]">
         <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">/ 2026 Onwards</span>
         <h2 className="mt-4 text-4xl md:text-6xl font-bold tracking-tight max-w-3xl leading-[1.05]">
           What&apos;s <span className="text-gradient">next</span>.

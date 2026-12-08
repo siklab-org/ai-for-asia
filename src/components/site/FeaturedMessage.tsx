@@ -125,7 +125,7 @@ export function FeaturedMessage() {
 
   return (
     <section id="featured-message" className="relative py-32 px-6 overflow-hidden">
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto max-w-[100rem]">
         {/* Decorative glow */}
         <div className="absolute -top-24 right-0 w-[500px] h-[500px] bg-gradient-brand blur-3xl opacity-10 rounded-full pointer-events-none" />
         <div className="absolute bottom-0 -left-40 w-[400px] h-[400px] bg-gradient-brand blur-3xl opacity-5 rounded-full pointer-events-none" />
@@ -169,7 +169,6 @@ export function FeaturedMessage() {
                 fill
                 sizes="380px"
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
 

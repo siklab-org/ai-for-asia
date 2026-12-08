@@ -80,7 +80,7 @@ export function Program() {
           50% { opacity: 0.9; transform: scaleX(1.4); }
         }
       `}</style>
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-[100rem]">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-12 md:mb-20">
           <div>
             <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">/ Program</span>

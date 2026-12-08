@@ -360,7 +360,7 @@ export function Speakers() {
   return (
     <>
       <section id="speakers" className="relative py-32 px-6">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[100rem]">
           <div className="flex items-end justify-between flex-wrap gap-6 mb-16">
             <div>
               <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">

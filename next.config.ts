@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "www.unac.org",
       },
+      {
+        protocol: "https",
+        hostname: "www.shiftcities.org",
+      },
     ],
   },
 };

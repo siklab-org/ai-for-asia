@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "motion/react";
 import Image from "next/image";
 
@@ -25,7 +27,7 @@ export function Hero() {
         className="absolute bottom-1/4 right-10 h-80 w-80 rounded-full bg-[#C671AF] blur-3xl opacity-30"
       />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-6 pt-32 pb-20 w-full">
+      <div className="relative z-10 mx-auto max-w-[100rem] px-6 pt-32 pb-20 w-full">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -96,9 +98,12 @@ export function Hero() {
               Supported by
             </span>
             <span className="h-px w-8 bg-white/10" />
-            <img
+            <Image
               src="/partners/nyc-white.png"
               alt="National Youth Council Singapore"
+              width={80}
+              height={80}
+              sizes="80px"
               className="h-20 w-auto opacity-80"
             />
           </div>

@@ -3,7 +3,7 @@ import Image from "next/image";
 export function CTA() {
   return (
     <section id="apply" className="relative py-32 px-6">
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-[100rem]">
         <div className="relative rounded-[2.5rem] overflow-hidden p-12 md:p-20 text-center">
           <div className="absolute inset-0 bg-gradient-brand animate-gradient" />
           <div className="absolute inset-0 grid-bg opacity-20" />

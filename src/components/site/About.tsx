@@ -75,7 +75,7 @@ export function About() {
         }}
       />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-6">
+      <div className="relative z-10 mx-auto max-w-[100rem] px-6">
         <Reveal>
           <div className="flex items-center gap-3 mb-4">
             <span className="h-px w-8 bg-gradient-to-r from-brand-3 to-transparent" />

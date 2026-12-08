@@ -3,7 +3,7 @@ import { Mail } from "lucide-react";
 export function Contact() {
   return (
     <section id="contact" className="relative py-32 px-6">
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-[100rem]">
         <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
           / Contact
         </span>

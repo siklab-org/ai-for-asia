@@ -263,7 +263,7 @@ export function Advisors() {
     <>
       <section id="advisors" className="relative py-32 px-6 overflow-hidden">
 
-        <div className="relative mx-auto max-w-5xl">
+        <div className="relative mx-auto max-w-[100rem]">
           {/* Header */}
           <div className="text-center mb-16">
             <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
@@ -279,7 +279,7 @@ export function Advisors() {
           </div>
 
           {/* Cards — centered 2-column layout */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {advisors.map((a, i) => (
               <AdvisorCard
                 key={a.name}

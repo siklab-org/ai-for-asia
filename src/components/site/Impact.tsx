@@ -1,3 +1,5 @@
+"use client";
+
 import dynamic from "next/dynamic";
 import { motion } from "motion/react";
 
@@ -19,7 +21,7 @@ const stats = [
 export function Impact() {
   return (
     <section id="impact" className="relative py-32 px-6 overflow-hidden">
-      <div className="relative mx-auto max-w-6xl">
+      <div className="relative mx-auto max-w-[100rem]">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">/ Impact</span>

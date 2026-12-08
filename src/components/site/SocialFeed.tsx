@@ -152,7 +152,7 @@ export function SocialFeed() {
 
   return (
     <section id="social" className="relative py-32 overflow-hidden">
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-[100rem] px-6">
         <div className="mb-14 md:mb-20">
           <span className="text-xs uppercase tracking-[0.3em] text-gradient font-medium">
             / Social
@@ -189,7 +189,7 @@ export function SocialFeed() {
 
       </div>
 
-      <div className="mx-auto max-w-7xl px-6">
+      <div className="mx-auto max-w-[100rem] px-6">
         <div className="flex justify-center items-center gap-2 mt-6 md:mt-8">
           {socialPosts.map((post, i) => (
             <button
