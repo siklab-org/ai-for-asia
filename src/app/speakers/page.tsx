@@ -1,5 +1,3 @@
-"use client";
-
 import { BackgroundAtmosphere } from "@/components/site/BackgroundAtmosphere";
 import { Nav } from "@/components/site/Nav";
 import { Speakers } from "@/components/site/Speakers";

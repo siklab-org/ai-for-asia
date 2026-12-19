@@ -23,6 +23,7 @@ export default function Home() {
       <Nav />
       <Hero />
       <SpeakerLogos />
+      <FellowStories />
       <Program />
       <Impact />
       <Partners />
@@ -30,7 +31,6 @@ export default function Home() {
       <Founders />
       <Advisors />
       <Fellows />
-      <FellowStories />
       <Future />
       <SocialFeed />
       <CTA />

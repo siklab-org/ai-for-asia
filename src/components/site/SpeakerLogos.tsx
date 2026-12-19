@@ -2,7 +2,6 @@
 
 const logos = [
   "/speaker-logos/80000.png",
-  "/speaker-logos/aap-logo.avif",
   "/speaker-logos/adb.png",
   "/speaker-logos/ai-safety-connect.png",
   "/speaker-logos/ai-singapore.png",
